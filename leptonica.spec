@@ -10,7 +10,7 @@
 
 Summary:	C library for image processing and image analysis operations
 Name:		leptonica
-Version:	1.84.1
+Version:	1.87.0
 Release:	1
 License:	MIT
 Group:		Graphics
@@ -23,7 +23,7 @@ BuildRequires:	pkgconfig(libtiff-4)
 BuildRequires:	pkgconfig(libpng)
 BuildRequires:	pkgconfig(zlib)
 # (fedora)
-Patch0:		leptonica_cmake.patch
+# dropped (no longer applies): Patch0:		leptonica_cmake.patch
 
 %description
 Well-tested C code for some basic image processing operations, along with
