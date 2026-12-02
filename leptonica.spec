@@ -11,10 +11,10 @@
 Summary:	C library for image processing and image analysis operations
 Name:		leptonica
 Version:	1.87.0
-Release:	1
+Release:	2
 License:	MIT
 Group:		Graphics
-Url:		https://www.leptonica.org
+Url:		http://www.leptonica.org/
 Source0:	https://github.com/DanBloomberg/leptonica/archive/refs/tags/%{version}/%{name}-%{version}.tar.gz
 BuildRequires:	cmake ninja
 BuildRequires:	giflib-devel
